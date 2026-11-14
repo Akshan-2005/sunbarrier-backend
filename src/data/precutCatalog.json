@@ -720,7 +720,7 @@
           "kits": [
             {
               "id": "byd-e-max-7-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -821,7 +821,7 @@
           "kits": [
             {
               "id": "hyundai-creta-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -3003,7 +3003,7 @@
           "kits": [
             {
               "id": "maserati-grecale-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -4255,7 +4255,7 @@
           "kits": [
             {
               "id": "tata-curvv-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -4466,7 +4466,7 @@
           "kits": [
             {
               "id": "tata-harrier-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -4586,7 +4586,7 @@
           "kits": [
             {
               "id": "tata-nexon-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -4945,7 +4945,7 @@
           "kits": [
             {
               "id": "tata-tata-harrier-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,
@@ -4964,7 +4964,7 @@
           "kits": [
             {
               "id": "tata-tatasafari-ev-g",
-              "name": "Not available on Ultraguard",
+              "name": "Not available for this vehicle",
               "badge": null,
               "price": null,
               "priceHasAsterisk": false,

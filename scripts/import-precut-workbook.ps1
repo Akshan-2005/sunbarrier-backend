@@ -119,6 +119,7 @@ try {
       $kitName = Clean-ProductName $kitNameText
       $status = 'available'
       if ($kitText -match '(?i)not available') { $status = 'not-available' } elseif ($kitText -match '(?i)coming soon') { $status = 'coming-soon' }
+      if ($status -eq 'not-available' -and $kitText -match '(?i)ultra\s*guard') { $kitName = 'Not available for this vehicle' }
       $imageCell = "$rowNumber|$columnNumber"; $kitImageUrl = $null
       if ($pictureByCell.ContainsKey($imageCell)) {
         $mediaPath = $pictureByCell[$imageCell]; $fileName = [IO.Path]::GetFileName($mediaPath)
