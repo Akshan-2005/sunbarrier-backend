@@ -117,6 +117,7 @@ try {
       $kitNameText = if ($priceMatch.Success) { $kitText.Substring(0, $priceMatch.Index).Trim() } else { ($kitText -split '\r?\n')[0].Trim() }
       $badge = $null; if ($kitNameText -match '^(?i)(Best Seller|New|New Arrival)\s+') { $badge = $Matches[1] }
       $kitName = Clean-ProductName $kitNameText
+      if ($kitName -match '(?i)\bexterior\s+precut\b') { continue }
       $status = 'available'
       if ($kitText -match '(?i)not available') { $status = 'not-available' } elseif ($kitText -match '(?i)coming soon') { $status = 'coming-soon' }
       if ($status -eq 'not-available' -and $kitText -match '(?i)ultra\s*guard') { $kitName = 'Not available for this vehicle' }
